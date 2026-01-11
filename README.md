@@ -2,4 +2,5 @@ This project is a C++ ASCII-based monster fighting game that takes place across 
 
 As the player progresses, they can collect a variety of weapons and magical scrolls. Each weapon has unique properties, including different attack ranges and damage values, allowing for diverse combat strategies. Scrolls enhance the player’s abilities by providing bonuses such as increased strength and improved accuracy, making the character stronger over time.
 
-The ultimate goal of the game is to successfully navigate through all levels of the maze, defeat or avoid enemies, and reach the golden idol. The project demonstrates core C++ concepts such as object-oriented programming, enemy AI behavior, and grid-based game logic within a classic ASCII-style interface.
+The ultimate goal of the game is to successfully navigate through all levels of the maze, defeat or avoid enemies, and reach the golden idol.
+
